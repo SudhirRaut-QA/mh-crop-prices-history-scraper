@@ -1,0 +1,1288 @@
+{
+  "timestamp": "2026-12-16T07:07:09.323919",
+  "execution_time_seconds": 119.78,
+  "execution_time_formatted": "1m 59s",
+  "crops": {
+    "onion": {
+      "marathi": "कांदा",
+      "english": "Onion",
+      "local": {
+        "मुंबई": {
+          "modal_price": 2800,
+          "min_price": 1800,
+          "max_price": 3800,
+          "arrival": 13183,
+          "variety": "---",
+          "trade_date": "16/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 3750,
+          "min_price": 3000,
+          "max_price": 4000,
+          "arrival": 2000,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 2111,
+          "min_price": 1799,
+          "max_price": 2301,
+          "arrival": 170,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "पुणे": {
+          "modal_price": 2350,
+          "min_price": 1000,
+          "max_price": 3700,
+          "arrival": 10301,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 1900,
+          "min_price": 1000,
+          "max_price": 2800,
+          "arrival": 420,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "सातारा": {
+          "modal_price": 3000,
+          "min_price": 1500,
+          "max_price": 4500,
+          "arrival": 137,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "राहता": {
+          "modal_price": 2600,
+          "min_price": 1000,
+          "max_price": 3200,
+          "arrival": 3842,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 1700,
+          "min_price": 100,
+          "max_price": 3700,
+          "arrival": 43207,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 2100,
+          "min_price": 1000,
+          "max_price": 3200,
+          "arrival": 406,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 2351,
+          "min_price": 1000,
+          "max_price": 2600,
+          "arrival": 17346,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 1550,
+          "min_price": 900,
+          "max_price": 2150,
+          "arrival": 3003,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "संगमनेर": {
+          "modal_price": 1100,
+          "min_price": 500,
+          "max_price": 2700,
+          "arrival": 6973,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "सटाणा": {
+          "modal_price": 2005,
+          "min_price": 525,
+          "max_price": 2365,
+          "arrival": 6575,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "नारायणगाव": {
+          "modal_price": 2200,
+          "min_price": 500,
+          "max_price": 4000,
+          "arrival": 42,
+          "variety": "चिंचवड",
+          "trade_date": "14/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 1500,
+          "min_price": 300,
+          "max_price": 2700,
+          "arrival": 32797,
+          "variety": "लाल",
+          "trade_date": "14/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 3000,
+          "min_price": 1000,
+          "max_price": 4000,
+          "arrival": 705,
+          "variety": "नं. १",
+          "trade_date": "12/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 4900,
+          "min_price": 4800,
+          "max_price": 5000,
+          "arrival": 3,
+          "variety": "नं. १",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "soyabean": {
+      "marathi": "सोयाबीन",
+      "english": "Soybean",
+      "local": {
+        "जळगाव": {
+          "modal_price": 7095,
+          "min_price": 6990,
+          "max_price": 7205,
+          "arrival": 39,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 7200,
+          "min_price": 6900,
+          "max_price": 7300,
+          "arrival": 313,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 7351,
+          "min_price": 6500,
+          "max_price": 7400,
+          "arrival": 351,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 7350,
+          "min_price": 4000,
+          "max_price": 7442,
+          "arrival": 400,
+          "variety": "हायब्रीड",
+          "trade_date": "15/12/2026"
+        },
+        "यवतमाळ": {
+          "modal_price": 6762,
+          "min_price": 6100,
+          "max_price": 7425,
+          "arrival": 309,
+          "variety": "काळा",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 7200,
+          "min_price": 6900,
+          "max_price": 7400,
+          "arrival": 47,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "तळेगाव": {
+          "modal_price": 7200,
+          "min_price": 7200,
+          "max_price": 7200,
+          "arrival": 15,
+          "variety": "नं. २",
+          "trade_date": "15/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 7200,
+          "min_price": 6400,
+          "max_price": 7225,
+          "arrival": 163,
+          "variety": "पिवळा",
+          "trade_date": "15/12/2026"
+        },
+        "लातूर": {
+          "modal_price": 7530,
+          "min_price": 7499,
+          "max_price": 7691,
+          "arrival": 2148,
+          "variety": "पिवळा",
+          "trade_date": "15/12/2026"
+        },
+        "जालना": {
+          "modal_price": 7300,
+          "min_price": 7050,
+          "max_price": 7450,
+          "arrival": 1766,
+          "variety": "पिवळा",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 7300,
+          "min_price": 6000,
+          "max_price": 7570,
+          "arrival": 1216,
+          "variety": "पिवळा",
+          "trade_date": "15/12/2026"
+        },
+        "हिंगणघाट": {
+          "modal_price": 6800,
+          "min_price": 6300,
+          "max_price": 7395,
+          "arrival": 2559,
+          "variety": "पिवळा",
+          "trade_date": "15/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 6850,
+          "min_price": 6600,
+          "max_price": 7150,
+          "arrival": 73,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "वाशिम": {
+          "modal_price": 7300,
+          "min_price": 6800,
+          "max_price": 7400,
+          "arrival": 350,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "राहता": {
+          "modal_price": 7309,
+          "min_price": 7309,
+          "max_price": 7309,
+          "arrival": 8,
+          "variety": "---",
+          "trade_date": "12/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 7025,
+          "min_price": 6850,
+          "max_price": 7200,
+          "arrival": 3311,
+          "variety": "लोकल",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "cotton": {
+      "marathi": "कापूस",
+      "english": "Cotton",
+      "local": {
+        "अकोला": {
+          "modal_price": 9600,
+          "min_price": 9450,
+          "max_price": 9700,
+          "arrival": 100,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "हिंगणघाट": {
+          "modal_price": 9300,
+          "min_price": 9100,
+          "max_price": 9520,
+          "arrival": 10212,
+          "variety": "मध्यम स्टेपल",
+          "trade_date": "15/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 9250,
+          "min_price": 9150,
+          "max_price": 9350,
+          "arrival": 55,
+          "variety": "---",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "maize": {
+      "marathi": "मका",
+      "english": "Maize",
+      "local": {
+        "नागपूर": {
+          "modal_price": 2695,
+          "min_price": 2650,
+          "max_price": 2711,
+          "arrival": 258,
+          "variety": "----",
+          "trade_date": "16/12/2026"
+        },
+        "पुणे": {
+          "modal_price": 2750,
+          "min_price": 2700,
+          "max_price": 2800,
+          "arrival": 4,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 3700,
+          "min_price": 3000,
+          "max_price": 4000,
+          "arrival": 590,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 2760,
+          "min_price": 2500,
+          "max_price": 2941,
+          "arrival": 2250,
+          "variety": "----",
+          "trade_date": "15/12/2026"
+        },
+        "सटाणा": {
+          "modal_price": 2700,
+          "min_price": 2500,
+          "max_price": 2930,
+          "arrival": 7910,
+          "variety": "हायब्रीड",
+          "trade_date": "15/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 2750,
+          "min_price": 2441,
+          "max_price": 2829,
+          "arrival": 900,
+          "variety": "हायब्रीड",
+          "trade_date": "15/12/2026"
+        },
+        "जालना": {
+          "modal_price": 2900,
+          "min_price": 2800,
+          "max_price": 3000,
+          "arrival": 504,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 3050,
+          "min_price": 3050,
+          "max_price": 3050,
+          "arrival": 8,
+          "variety": "पिवळी",
+          "trade_date": "15/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 3253,
+          "min_price": 3253,
+          "max_price": 3253,
+          "arrival": 1,
+          "variety": "हायब्रीड",
+          "trade_date": "14/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 2700,
+          "min_price": 2700,
+          "max_price": 2700,
+          "arrival": 34,
+          "variety": "लाल",
+          "trade_date": "14/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 2700,
+          "min_price": 2500,
+          "max_price": 2900,
+          "arrival": 46,
+          "variety": "लोकल",
+          "trade_date": "14/12/2026"
+        },
+        "राहता": {
+          "modal_price": 2500,
+          "min_price": 2500,
+          "max_price": 2500,
+          "arrival": 2,
+          "variety": "----",
+          "trade_date": "11/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 2662,
+          "min_price": 2600,
+          "max_price": 2725,
+          "arrival": 22,
+          "variety": "लाल",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "wheat": {
+      "marathi": "गहू",
+      "english": "Wheat",
+      "local": {
+        "नागपूर": {
+          "modal_price": 3012,
+          "min_price": 2750,
+          "max_price": 3100,
+          "arrival": 173,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 4250,
+          "min_price": 3000,
+          "max_price": 5500,
+          "arrival": 4138,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "पुणे": {
+          "modal_price": 5750,
+          "min_price": 5500,
+          "max_price": 6000,
+          "arrival": 565,
+          "variety": "शरबती",
+          "trade_date": "16/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 3000,
+          "min_price": 2800,
+          "max_price": 3366,
+          "arrival": 51,
+          "variety": "२१८९",
+          "trade_date": "15/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 2870,
+          "min_price": 2851,
+          "max_price": 2900,
+          "arrival": 6,
+          "variety": "२१८९",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 2785,
+          "min_price": 2705,
+          "max_price": 2890,
+          "arrival": 60,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "हिंगणघाट": {
+          "modal_price": 2740,
+          "min_price": 2630,
+          "max_price": 2851,
+          "arrival": 189,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "सटाणा": {
+          "modal_price": 3300,
+          "min_price": 2557,
+          "max_price": 3704,
+          "arrival": 26,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "तळेगाव": {
+          "modal_price": 3000,
+          "min_price": 3000,
+          "max_price": 3000,
+          "arrival": 2,
+          "variety": "नं. २",
+          "trade_date": "15/12/2026"
+        },
+        "जालना": {
+          "modal_price": 2950,
+          "min_price": 2850,
+          "max_price": 3511,
+          "arrival": 321,
+          "variety": "नं. ३",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 3780,
+          "min_price": 2865,
+          "max_price": 4820,
+          "arrival": 794,
+          "variety": "शरबती",
+          "trade_date": "15/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 2825,
+          "min_price": 2800,
+          "max_price": 2850,
+          "arrival": 30,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "संगमनेर": {
+          "modal_price": 3000,
+          "min_price": 3000,
+          "max_price": 3000,
+          "arrival": 23,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 3000,
+          "min_price": 2950,
+          "max_price": 3270,
+          "arrival": 188,
+          "variety": "२१८९",
+          "trade_date": "14/12/2026"
+        },
+        "यवतमाळ": {
+          "modal_price": 2700,
+          "min_price": 2700,
+          "max_price": 2700,
+          "arrival": 4,
+          "variety": "लोकल",
+          "trade_date": "14/12/2026"
+        },
+        "राहता": {
+          "modal_price": 2700,
+          "min_price": 2700,
+          "max_price": 2700,
+          "arrival": 6,
+          "variety": "---",
+          "trade_date": "12/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 3050,
+          "min_price": 2950,
+          "max_price": 3150,
+          "arrival": 50,
+          "variety": "२१८९",
+          "trade_date": "11/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 3500,
+          "min_price": 3400,
+          "max_price": 3600,
+          "arrival": 3,
+          "variety": "शरबती",
+          "trade_date": "11/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 2806,
+          "min_price": 2611,
+          "max_price": 3000,
+          "arrival": 38,
+          "variety": "लोकल",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "arhar-turred-gram-whole": {
+      "marathi": "तूर",
+      "english": "Tur",
+      "local": {
+        "लातूर": {
+          "modal_price": 9900,
+          "min_price": 8450,
+          "max_price": 10300,
+          "arrival": 351,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 9125,
+          "min_price": 9100,
+          "max_price": 9805,
+          "arrival": 24,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "जालना": {
+          "modal_price": 9100,
+          "min_price": 9000,
+          "max_price": 9100,
+          "arrival": 9,
+          "variety": "काळी",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 9000,
+          "min_price": 8510,
+          "max_price": 9590,
+          "arrival": 119,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 9800,
+          "min_price": 7800,
+          "max_price": 10100,
+          "arrival": 311,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "यवतमाळ": {
+          "modal_price": 9225,
+          "min_price": 9225,
+          "max_price": 9225,
+          "arrival": 11,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 8637,
+          "min_price": 8450,
+          "max_price": 8700,
+          "arrival": 9,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "हिंगणघाट": {
+          "modal_price": 9200,
+          "min_price": 8640,
+          "max_price": 9760,
+          "arrival": 184,
+          "variety": "लाल",
+          "trade_date": "15/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 8900,
+          "min_price": 6000,
+          "max_price": 9300,
+          "arrival": 28,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 8692,
+          "min_price": 7000,
+          "max_price": 8852,
+          "arrival": 36,
+          "variety": "लाल",
+          "trade_date": "14/12/2026"
+        },
+        "तळेगाव": {
+          "modal_price": 8000,
+          "min_price": 8000,
+          "max_price": 8000,
+          "arrival": 1,
+          "variety": "नं. २",
+          "trade_date": "14/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 6000,
+          "min_price": 6000,
+          "max_price": 6000,
+          "arrival": 1,
+          "variety": "---",
+          "trade_date": "10/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 9700,
+          "min_price": 9500,
+          "max_price": 9900,
+          "arrival": 718,
+          "variety": "लाल",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "bengal-gram-gram-whole": {
+      "marathi": "हरभरा",
+      "english": "Harbara",
+      "local": {
+        "पुणे": {
+          "modal_price": 9050,
+          "min_price": 8500,
+          "max_price": 9600,
+          "arrival": 45,
+          "variety": "---",
+          "trade_date": "16/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 6000,
+          "min_price": 5500,
+          "max_price": 6000,
+          "arrival": 6,
+          "variety": "चाफा",
+          "trade_date": "16/12/2026"
+        },
+        "लातूर": {
+          "modal_price": 7300,
+          "min_price": 6711,
+          "max_price": 7430,
+          "arrival": 511,
+          "variety": "लाल",
+          "trade_date": "16/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 7050,
+          "min_price": 6750,
+          "max_price": 7151,
+          "arrival": 77,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 9300,
+          "min_price": 8500,
+          "max_price": 9800,
+          "arrival": 578,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 7000,
+          "min_price": 6800,
+          "max_price": 7111,
+          "arrival": 2,
+          "variety": "हायब्रीड",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 6995,
+          "min_price": 6850,
+          "max_price": 7050,
+          "arrival": 25,
+          "variety": "काबुली",
+          "trade_date": "15/12/2026"
+        },
+        "जालना": {
+          "modal_price": 6800,
+          "min_price": 5800,
+          "max_price": 7300,
+          "arrival": 132,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "हिंगणघाट": {
+          "modal_price": 6800,
+          "min_price": 6400,
+          "max_price": 7390,
+          "arrival": 352,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 6200,
+          "min_price": 6000,
+          "max_price": 6400,
+          "arrival": 21,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "वाशिम": {
+          "modal_price": 7000,
+          "min_price": 6700,
+          "max_price": 7100,
+          "arrival": 20,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 7300,
+          "min_price": 7270,
+          "max_price": 7500,
+          "arrival": 25,
+          "variety": "बोल्ड",
+          "trade_date": "14/12/2026"
+        },
+        "लासलगाव": {
+          "modal_price": 6500,
+          "min_price": 6500,
+          "max_price": 6500,
+          "arrival": 1,
+          "variety": "लोकल",
+          "trade_date": "14/12/2026"
+        },
+        "राहता": {
+          "modal_price": 6900,
+          "min_price": 6900,
+          "max_price": 6900,
+          "arrival": 9,
+          "variety": "---",
+          "trade_date": "11/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 8500,
+          "min_price": 8400,
+          "max_price": 8600,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 7075,
+          "min_price": 6700,
+          "max_price": 7450,
+          "arrival": 321,
+          "variety": "लोकल",
+          "trade_date": "10/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "tomato": {
+      "marathi": "टोमॅटो",
+      "english": "Tomato",
+      "local": {
+        "पंढरपूर": {
+          "modal_price": 1100,
+          "min_price": 500,
+          "max_price": 1700,
+          "arrival": 28,
+          "variety": "हायब्रीड",
+          "trade_date": "16/12/2026"
+        },
+        "पुणे": {
+          "modal_price": 1200,
+          "min_price": 600,
+          "max_price": 1800,
+          "arrival": 1692,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 1500,
+          "min_price": 1400,
+          "max_price": 1600,
+          "arrival": 2504,
+          "variety": "नं. १",
+          "trade_date": "16/12/2026"
+        },
+        "सातारा": {
+          "modal_price": 1250,
+          "min_price": 1000,
+          "max_price": 1500,
+          "arrival": 78,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "राहता": {
+          "modal_price": 1100,
+          "min_price": 500,
+          "max_price": 1700,
+          "arrival": 111,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 1250,
+          "min_price": 1000,
+          "max_price": 1500,
+          "arrival": 167,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "नारायणगाव": {
+          "modal_price": 1500,
+          "min_price": 250,
+          "max_price": 1700,
+          "arrival": 780,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 875,
+          "min_price": 500,
+          "max_price": 1000,
+          "arrival": 300,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 1200,
+          "min_price": 700,
+          "max_price": 1500,
+          "arrival": 14,
+          "variety": "नं. १",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 900,
+          "min_price": 300,
+          "max_price": 1400,
+          "arrival": 222,
+          "variety": "वैशाली",
+          "trade_date": "15/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 700,
+          "min_price": 500,
+          "max_price": 1000,
+          "arrival": 104,
+          "variety": "वैशाली",
+          "trade_date": "15/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 1000,
+          "min_price": 200,
+          "max_price": 1800,
+          "arrival": 326,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "पिंपळगाव": {
+          "modal_price": 555,
+          "min_price": 250,
+          "max_price": 925,
+          "arrival": 17080,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "संगमनेर": {
+          "modal_price": 625,
+          "min_price": 250,
+          "max_price": 1000,
+          "arrival": 45,
+          "variety": "---",
+          "trade_date": "13/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 400,
+          "min_price": 300,
+          "max_price": 500,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "pomegranate": {
+      "marathi": "डाळिंब",
+      "english": "Pomegranate",
+      "local": {
+        "पुणे": {
+          "modal_price": 5700,
+          "min_price": 1500,
+          "max_price": 10000,
+          "arrival": 1266,
+          "variety": "आरक्ता",
+          "trade_date": "16/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 5000,
+          "min_price": 2000,
+          "max_price": 6000,
+          "arrival": 956,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 9000,
+          "min_price": 8000,
+          "max_price": 10000,
+          "arrival": 67,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 10000,
+          "min_price": 8000,
+          "max_price": 12000,
+          "arrival": 836,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "राहता": {
+          "modal_price": 3500,
+          "min_price": 1000,
+          "max_price": 10000,
+          "arrival": 143,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "सांगोला": {
+          "modal_price": 11000,
+          "min_price": 4000,
+          "max_price": 18000,
+          "arrival": 475,
+          "variety": "भगवा",
+          "trade_date": "15/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 8500,
+          "min_price": 6000,
+          "max_price": 11000,
+          "arrival": 18,
+          "variety": "गणेश",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 4500,
+          "min_price": 1000,
+          "max_price": 13500,
+          "arrival": 583,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 11000,
+          "min_price": 2500,
+          "max_price": 14000,
+          "arrival": 15,
+          "variety": "नं. १",
+          "trade_date": "15/12/2026"
+        },
+        "संगमनेर": {
+          "modal_price": 5500,
+          "min_price": 1000,
+          "max_price": 10000,
+          "arrival": 48,
+          "variety": "भगवा",
+          "trade_date": "14/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 8000,
+          "min_price": 2000,
+          "max_price": 14000,
+          "arrival": 28,
+          "variety": "---",
+          "trade_date": "12/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "garlic": {
+      "marathi": "लसूण",
+      "english": "Garlic",
+      "local": {
+        "पुणे": {
+          "modal_price": 13500,
+          "min_price": 7000,
+          "max_price": 20000,
+          "arrival": 400,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 16500,
+          "min_price": 6000,
+          "max_price": 20000,
+          "arrival": 840,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "राहता": {
+          "modal_price": 10500,
+          "min_price": 9000,
+          "max_price": 12000,
+          "arrival": 3,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 16500,
+          "min_price": 10000,
+          "max_price": 23000,
+          "arrival": 108,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "बारामती": {
+          "modal_price": 12000,
+          "min_price": 8000,
+          "max_price": 15000,
+          "arrival": 60,
+          "variety": "नं. १",
+          "trade_date": "15/12/2026"
+        },
+        "अकोला": {
+          "modal_price": 13000,
+          "min_price": 7000,
+          "max_price": 20000,
+          "arrival": 130,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "नारायणगाव": {
+          "modal_price": 12000,
+          "min_price": 8000,
+          "max_price": 16000,
+          "arrival": 3,
+          "variety": "---",
+          "trade_date": "13/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 10000,
+          "min_price": 6000,
+          "max_price": 14000,
+          "arrival": 17,
+          "variety": "---",
+          "trade_date": "12/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 17500,
+          "min_price": 15000,
+          "max_price": 20000,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 11000,
+          "min_price": 6000,
+          "max_price": 16000,
+          "arrival": 223,
+          "variety": "लोकल",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "marigold-calcutta": {
+      "marathi": "झेंडू",
+      "english": "Marigold",
+      "local": {
+        "पुणे": {
+          "modal_price": 3500,
+          "min_price": 1000,
+          "max_price": 6000,
+          "arrival": 325,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 45,
+          "min_price": 40,
+          "max_price": 50,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "rose-local": {
+      "marathi": "गुलाब",
+      "english": "Rose",
+      "local": {
+        "पुणे": {
+          "modal_price": 5000,
+          "min_price": 2000,
+          "max_price": 8000,
+          "arrival": 64,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 30,
+          "min_price": 20,
+          "max_price": 40,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "green-chilli": {
+      "marathi": "हिरवी मिरची",
+      "english": "Green Chilli",
+      "local": {
+        "पुणे": {
+          "modal_price": 3750,
+          "min_price": 2500,
+          "max_price": 5000,
+          "arrival": 889,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "मुंबई": {
+          "modal_price": 4300,
+          "min_price": 2600,
+          "max_price": 6000,
+          "arrival": 1394,
+          "variety": "लोकल",
+          "trade_date": "16/12/2026"
+        },
+        "अमरावती": {
+          "modal_price": 2750,
+          "min_price": 2500,
+          "max_price": 3000,
+          "arrival": 117,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "सातारा": {
+          "modal_price": 2500,
+          "min_price": 2000,
+          "max_price": 3000,
+          "arrival": 25,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "राहता": {
+          "modal_price": 2750,
+          "min_price": 2500,
+          "max_price": 3000,
+          "arrival": 21,
+          "variety": "---",
+          "trade_date": "15/12/2026"
+        },
+        "जळगाव": {
+          "modal_price": 2200,
+          "min_price": 2000,
+          "max_price": 2500,
+          "arrival": 95,
+          "variety": "लवंगी",
+          "trade_date": "15/12/2026"
+        },
+        "सोलापूर": {
+          "modal_price": 3000,
+          "min_price": 2000,
+          "max_price": 4000,
+          "arrival": 80,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "नागपूर": {
+          "modal_price": 2725,
+          "min_price": 2500,
+          "max_price": 2800,
+          "arrival": 350,
+          "variety": "लोकल",
+          "trade_date": "15/12/2026"
+        },
+        "नारायणगाव": {
+          "modal_price": 4200,
+          "min_price": 500,
+          "max_price": 7900,
+          "arrival": 74,
+          "variety": "---",
+          "trade_date": "14/12/2026"
+        },
+        "अहिल्यानगर": {
+          "modal_price": 2500,
+          "min_price": 2000,
+          "max_price": 3000,
+          "arrival": 72,
+          "variety": "---",
+          "trade_date": "12/12/2026"
+        },
+        "कल्याण": {
+          "modal_price": 2500,
+          "min_price": 2000,
+          "max_price": 3000,
+          "arrival": 3,
+          "variety": "हायब्रीड",
+          "trade_date": "11/12/2026"
+        }
+      },
+      "outstate": {}
+    },
+    "silk-cocoonbh-double-hybr": {
+      "marathi": "रेशीम कोष",
+      "english": "Cocoon",
+      "local": {},
+      "outstate": {}
+    }
+  }
+}
